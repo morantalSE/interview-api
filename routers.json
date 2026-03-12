@@ -1,0 +1,67 @@
+{
+  "routers": [
+    {
+      "id": "A",
+      "location": "Roof",
+      "devices": [
+        {
+          "id": 1,
+          "type": "sensor",
+          "status": "off"
+        },
+        {
+          "id": 2,
+          "type": "meter",
+          "status": "on"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "location": "Garage",
+      "devices": [
+        {
+          "id": 3,
+          "type": "sensor",
+          "status": "off"
+        },
+        {
+          "id": 5,
+          "type": "meter",
+          "status": "off"
+        },
+        {
+          "id": 6,
+          "type": "sensor",
+          "status": "on"
+        }
+      ],
+      "children": [
+        {
+          "id": "C",
+          "location": "Basement",
+          "devices": [
+            {
+              "id": 4,
+              "type": "meter",
+              "status": "off"
+            }
+          ],
+          "children": [
+            {
+              "id": "D",
+              "location": "Garden",
+              "devices": [
+                {
+                  "id": 7,
+                  "type": "meter",
+                  "status": "off"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
